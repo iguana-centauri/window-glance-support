@@ -1,5 +1,7 @@
 # Windows Perch
 
+[Official website](https://iguana-centauri.github.io/windows-perch/)
+
 Windows Perch is a window switcher for Windows. Press the shortcut to see your open windows arranged by monitor. Click a window to switch to it, or type part of its title or app name to find it.
 
 ## Downloads
